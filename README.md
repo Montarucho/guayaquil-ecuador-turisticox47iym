@@ -1,0 +1,1 @@
+# guayaquil-ecuador-turisticox47iym
